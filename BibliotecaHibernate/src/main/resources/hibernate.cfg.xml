@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hibernate-configuration xmlns="http://www.hibernate.org/xsd/orm/cfg">
+    <session-factory>
+
+        <property name="hibernate.connection.driver_class">org.mariadb.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mariadb://localhost:3306/biblioteca_db</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">5465</property>
+
+        <property name="hibernate.dialect">org.hibernate.dialect.MariaDBDialect</property>
+        <property name="hibernate.hbm2ddl.auto">validate</property>
+        <property name="hibernate.show_sql">false</property>
+        <property name="hibernate.format_sql">false</property>
+        <property name="hibernate.highlight_sql">false</property>
+
+        <mapping class="com.biblioteca.modelo.Autor"/>
+        <mapping class="com.biblioteca.modelo.Libro"/>
+        <mapping class="com.biblioteca.modelo.Prestamo"/>
+
+    </session-factory>
+</hibernate-configuration>
